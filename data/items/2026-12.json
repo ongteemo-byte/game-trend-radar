@@ -1,5 +1,27 @@
 [
  {
+  "id": "f3ee02754b28",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "Panic lowers price of Playdate to $199",
+  "link": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
+  "published": "2026-12-16T21:15:00Z",
+  "collected_at": "2026-12-17T03:58:14Z",
+  "summary": "A video game console getting cheaper in 2026 is a rare sight indeed.",
+  "state": "new"
+ },
+ {
+  "id": "953cedf521c5",
+  "source": "GamesIndustry.biz",
+  "category": "news",
+  "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
+  "link": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+  "published": "2026-12-16T20:48:20Z",
+  "collected_at": "2026-12-17T03:58:14Z",
+  "summary": "The European Commission has adopted new state aid rules that explicitly cover games for the first time, allowing EU member states to fund game development without first notifying the Commission. Read more",
+  "state": "new"
+ },
+ {
   "id": "7daa146cf413",
   "source": "Game Developer",
   "category": "news",
