@@ -1,5 +1,49 @@
 [
  {
+  "id": "4bf9ac11b53a",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+  "link": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+  "published": "2026-12-17T19:45:00Z",
+  "collected_at": "2026-12-18T03:19:09Z",
+  "summary": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
+  "state": "new"
+ },
+ {
+  "id": "11eec76e4405",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
+  "link": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+  "published": "2026-12-17T19:01:00Z",
+  "collected_at": "2026-12-18T03:19:09Z",
+  "summary": "Rand co-founded the company in 1987 and has been its CEO ever since.",
+  "state": "new"
+ },
+ {
+  "id": "d2878d363078",
+  "source": "GamesIndustry.biz",
+  "category": "news",
+  "title": "GTA 6 stole the most players from Minecraft",
+  "link": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+  "published": "2026-12-17T17:51:10Z",
+  "collected_at": "2026-12-18T03:19:09Z",
+  "summary": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November. Read more",
+  "state": "new"
+ },
+ {
+  "id": "32eb321f509a",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "GameMaker restructures, lays off undisclosed number of staff",
+  "link": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+  "published": "2026-12-17T17:31:00Z",
+  "collected_at": "2026-12-18T03:19:09Z",
+  "summary": "The company behind the long-running engine is laying off workers as a \"necessary step\" in changing its business model.",
+  "state": "new"
+ },
+ {
   "id": "c1123027e638",
   "source": "Game Developer",
   "category": "news",
