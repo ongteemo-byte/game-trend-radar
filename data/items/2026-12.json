@@ -1,5 +1,49 @@
 [
  {
+  "id": "4c71ddc03090",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+  "link": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+  "published": "2026-12-18T19:30:00Z",
+  "collected_at": "2026-12-19T03:13:09Z",
+  "summary": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
+  "state": "new"
+ },
+ {
+  "id": "9932ad67f4f8",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "Sony CEO says the company is not rushing its next-generation consoles",
+  "link": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+  "published": "2026-12-18T18:42:07Z",
+  "collected_at": "2026-12-19T03:13:09Z",
+  "summary": "Despite all indications that a PlayStation 6 is in the works, Sony's CEO is making statements that the company is choosing to take a generational transition more slowly.",
+  "state": "new"
+ },
+ {
+  "id": "4dcd738dad63",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "New release roundup: Silver Palace, Minecraft Dungeons, Angry Birds: Egg Wars, and more",
+  "link": "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more/",
+  "published": "2026-12-18T18:36:00Z",
+  "collected_at": "2026-12-19T03:13:09Z",
+  "summary": "While the deals and the stats of the gaming world are important, nothing would happen without the research, funding and, of course, development that goes into making a great game. So here’s a collection of the most exciting new mobile games right now, the developers and publishers behind them, and why, exactly, they've made the cut. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "e4d8ce40b749",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "EA and Savvy's future, creator concerns over Roblox ads and Spyke Games' recipe for repeat success | Week in Views",
+  "link": "https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/",
+  "published": "2026-12-18T17:00:00Z",
+  "collected_at": "2026-12-19T03:13:09Z",
+  "summary": "The games industry moves quickly and while stories may come and go there are some that we just can't let go of… So, to give those particularly thorny topics a further going over we've created a weekly digest where the members of the PocketGamer.biz team share their thoughts and go that little bit deeper on some of the more interesting things that have happened in mobile gaming in the past week. ..",
+  "state": "new"
+ },
+ {
   "id": "968023922ac1",
   "source": "Game Developer",
   "category": "news",
