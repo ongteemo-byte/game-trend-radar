@@ -1,5 +1,126 @@
 [
  {
+  "id": "969ecff9f5ee",
+  "source": "Game Developer",
+  "category": "news",
+  "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+  "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+  "published": "2026-12-24T15:34:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
+  "state": "new"
+ },
+ {
+  "id": "593d25d0c6f9",
+  "source": "Game World Observer",
+  "category": "news",
+  "title": "The owners of Naughty Dog made peace with Naughty Cat — they were disputing over a trademark",
+  "link": "https://gameworldobserver.com/2026/12/24/the-owners-of-naughty-dog-made-peace-with-naughty-cat-they-were-disputing-over-a-trademark",
+  "published": "2026-12-24T13:48:27Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "A year and a half ago, a conflict broke out between Sony Corporation, owner of the Naughty Dog studio, and the Hong Kong company Naughty Cat, but now it is nearly resolved. The parties have reached a compromise.",
+  "state": "new"
+ },
+ {
+  "id": "cc41ab582828",
+  "source": "GamesIndustry.biz",
+  "category": "news",
+  "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
+  "link": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+  "published": "2026-12-24T13:17:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more",
+  "state": "new"
+ },
+ {
+  "id": "3fa3639260b0",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "The most downloaded mobile games of 2026",
+  "link": "https://www.pocketgamer.biz/the-most-downloaded-mobile-games-of-2026/",
+  "published": "2026-12-24T13:00:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "We’ve just analysed 2026’s top grossing mobile games and the year’s hottest new releases. Here, we take a look at the most downloaded mobile titles and the key stories from the top charts. The estimates are taken from mobile intelligence platform AppMagic and include data for the App Store and Google Play. All estimates are from January 1st to December 23rd, 2026. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "d17e0c401a10",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Key MENA trends 2026: Saudi ownership era, the publisher debate, Roblox and the role of AI",
+  "link": "https://www.pocketgamer.biz/key-mena-trends-2026-saudi-ownership-era-the-publisher-debate-roblox-and-the-role-of-ai/",
+  "published": "2026-12-24T11:00:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "The MENA games industry spent 2026 turning last year's partnerships and promises into ownership stakes and console releases while studios across the region leaned on AI and the web to build more with less. Once again, Saudi Arabia remained the region's centre of gravity, with PIF's $55 billion EA buyout reshaping its place in the global games industry. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "bfe0fa5c4774",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "The Mobile Mavens' games industry predictions for 2027 | Part 1",
+  "link": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-1/",
+  "published": "2026-12-24T10:45:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Throughout our end-of-year Mobile Mavens series, we've asked our Mavens to reflect on the games, companies and trends that stood out to them in 2026. Now, we're turning our attention to the year ahead. We asked our Mobile Mavens to share their predictions for 2027, from the opportunities they see emerging to the challenges they expect the industry to face. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "a49f19935116",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Moon Active enters sort puzzle genre with Sort Perfect",
+  "link": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/",
+  "published": "2026-12-24T10:30:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Moon Active has entered the sort puzzle genre with Sort Perfect, a new mobile game that challenges players to organise objects into categories and clear each scene. In marks the continuation of an expansion into other genres outside of its flagship coin looter Coin Master. Over the past two years, the company has released games across several categories, including Coin Master - Board Adventure, Dr",
+  "state": "new"
+ },
+ {
+  "id": "74767798d784",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Block Blast Lite arrives on iOS after Google Play debut",
+  "link": "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/",
+  "published": "2026-12-24T10:28:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Hungry Studio has launched Block Blast Lite on the App Store, bringing the lightweight version of its hit puzzle game to iOS after it passed 17.5 million downloads on Google Play. Described as the official lightweight version of Block Blast, Hungry Studio said the game is designed for phones with limited storage or modest hardware. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "7c0893afc3d0",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Gangstar Mirage City to shut down in February 2027",
+  "link": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+  "published": "2026-12-24T10:20:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Level Infinite and Gameloft will shut down Gangstar Mirage City on February 22nd, 2027, ending its service less than a year after its launch. The game's official X account posted that the shutdown will affect all supported markets, including Southeast Asia, South Asia, Central and Eastern Europe, MENA and LATAM. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "a16a0c4e3eef",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Roblox agrees to pay Texas $75m to settle child safety lawsuit",
+  "link": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+  "published": "2026-12-24T10:15:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Roblox has agreed to pay Texas $75 million to settle a lawsuit over child safety on its platform. Under the agreed final judgment, Roblox will pay the sum in five annual instalments of $15m, with the first due by February 3rd, 2027. Of that first instalment, $10m covers the Texas Attorney General's legal and investigation costs. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "0a05ddaefd8b",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Company Spotlight: Photon",
+  "link": "https://www.pocketgamer.biz/company-spotlight-photon-engine/",
+  "published": "2026-12-24T09:00:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Company name Exit Games GmbH / Exit Games Inc ... [ MORE ]",
+  "state": "new"
+ },
+ {
   "id": "9bc3db1472ee",
   "source": "PocketGamer.biz",
   "category": "news",
@@ -8,6 +129,17 @@
   "published": "2026-12-23T17:00:00Z",
   "collected_at": "2026-12-23T18:26:58Z",
   "summary": "We’ve already taken a look at this year's top new mobile game releases and biggest trends. Here, we analyse the top revenue generators and hot stories from 2026’s biggest mobile titles. The estimates are taken from mobile intelligence platform AppMagic and include data for the App Store and Google Play. All estimates are net revenue from January 1st to December 22nd, 2026. ... [ MORE ]",
+  "state": "new"
+ },
+ {
+  "id": "0334f771e696",
+  "source": "PocketGamer.biz",
+  "category": "news",
+  "title": "Company Spotlight: Tebex",
+  "link": "https://www.pocketgamer.biz/company-spotlight-tebex/",
+  "published": "2026-12-23T17:00:00Z",
+  "collected_at": "2026-12-24T18:06:16Z",
+  "summary": "Company name: Tebex ... [ MORE ]",
   "state": "new"
  },
  {
